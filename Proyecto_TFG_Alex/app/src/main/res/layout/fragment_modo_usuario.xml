@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- TITULO -->
+        <TextView
+            android:id="@+id/txtBienvenida"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Qué quieres hacer?"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- DAR AYUDA -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDarAyuda"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Dar ayuda"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp"
+            app:cornerRadius="14dp"
+            app:backgroundTint="@color/primaryVariant"/>
+
+        <!-- BUSCAR AYUDA -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBuscarAyuda"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Buscar ayuda"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp"
+            app:cornerRadius="14dp"
+            app:backgroundTint="@color/primaryVariant"/>
+
+        <!-- SOLICITUDES -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSolicitudes"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Solicitudes"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp"
+            app:cornerRadius="14dp"
+            app:backgroundTint="#3949AB"/>
+
+        <!-- CAMBIAR USUARIO -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCambiarUsuario"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Cambiar usuario"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp"
+            app:cornerRadius="14dp"
+            app:backgroundTint="#424242"/>
+
+        <!-- 🔥 NUEVO BOTÓN IR MENÚ PRINCIPAL -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIrMenuPrincipal"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Ir al menú principal"
+            android:textColor="@android:color/white"
+            app:cornerRadius="14dp"
+            app:backgroundTint="#1E88E5"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

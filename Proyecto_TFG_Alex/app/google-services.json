@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215153950021",
+    "project_id": "proyectotfgalex",
+    "storage_bucket": "proyectotfgalex.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215153950021:android:4585ae9ea7b3fed09f522c",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_tfg_alex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmGMVCD8wWI7UY_aNGG5XWq7IYPAqFSp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

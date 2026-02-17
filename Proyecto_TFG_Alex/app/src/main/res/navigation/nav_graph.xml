@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/FirstFragment">
+
+    <fragment
+        android:id="@+id/FirstFragment"
+        android:name="com.example.proyecto_tfg_alex.FirstFragment"
+        tools:layout="@layout/fragment_first">
+
+        <action
+            android:id="@+id/action_FirstFragment_to_item_categoria"
+            app:destination="@id/item_categoria" />
+        <action
+            android:id="@+id/action_FirstFragment_to_registro"
+            app:destination="@id/registro" />
+        <action
+            android:id="@+id/action_FirstFragment_to_login"
+            app:destination="@id/login" />
+        <action
+            android:id="@+id/action_FirstFragment_to_listaUsuarios"
+            app:destination="@id/listaUsuarios" />
+    </fragment>
+    <fragment
+        android:id="@+id/item_categoria"
+        android:name="com.example.proyecto_tfg_alex.item_categoria"
+
+        tools:layout="@layout/fragment_item_categoria" >
+        <action
+            android:id="@+id/action_item_categoria_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+        <action
+            android:id="@+id/action_item_categoria_to_listaUsuarios"
+            app:destination="@id/listaUsuarios" />
+    </fragment>
+    <fragment
+        android:id="@+id/registro"
+        android:name="com.example.proyecto_tfg_alex.registro"
+
+        tools:layout="@layout/fragment_registro" >
+        <action
+            android:id="@+id/action_registro_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+        <action
+            android:id="@+id/action_registro_to_login"
+            app:destination="@id/login" />
+    </fragment>
+    <fragment
+        android:id="@+id/login"
+        android:name="com.example.proyecto_tfg_alex.login"
+
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_login_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+        <action
+            android:id="@+id/action_login_to_registro"
+            app:destination="@id/registro" />
+        <action
+            android:id="@+id/action_login_to_modoUsuario"
+            app:destination="@id/modoUsuario" />
+    </fragment>
+    <fragment
+        android:id="@+id/modoUsuario"
+        android:name="com.example.proyecto_tfg_alex.modoUsuario"
+
+        tools:layout="@layout/fragment_modo_usuario" >
+        <action
+            android:id="@+id/action_modoUsuario_to_login"
+            app:destination="@id/login" />
+        <action
+            android:id="@+id/action_modoUsuario_to_altahabilidad"
+            app:destination="@id/altahabilidad" />
+        <action
+            android:id="@+id/action_modoUsuario_to_solicitudes"
+            app:destination="@id/solicitudes" />
+    </fragment>
+    <fragment
+        android:id="@+id/altahabilidad"
+        android:name="com.example.proyecto_tfg_alex.altahabilidad"
+
+        tools:layout="@layout/fragment_altahabilidad" >
+        <action
+            android:id="@+id/action_altahabilidad_to_modoUsuario"
+            app:destination="@id/modoUsuario" />
+        <action
+            android:id="@+id/action_altahabilidad_to_listaUsuarios"
+            app:destination="@id/listaUsuarios" />
+        <action
+            android:id="@+id/action_altahabilidad_to_item_categoria"
+            app:destination="@id/item_categoria" />
+        <action
+            android:id="@+id/action_altahabilidad_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/listaUsuarios"
+        android:name="com.example.proyecto_tfg_alex.ListaUsuarios"
+
+        tools:layout="@layout/fragment_lista_usuarios" >
+        <action
+            android:id="@+id/action_listaUsuarios_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+        <action
+            android:id="@+id/action_listaUsuarios_to_item_categoria"
+            app:destination="@id/item_categoria" />
+        <action
+            android:id="@+id/action_listaUsuarios_to_verFicha"
+            app:destination="@id/verFicha" />
+    </fragment>
+    <fragment
+        android:id="@+id/verFicha"
+        android:name="com.example.proyecto_tfg_alex.VerFicha"
+
+        tools:layout="@layout/fragment_ver_ficha" >
+        <action
+            android:id="@+id/action_verFicha_to_listaUsuarios"
+            app:destination="@id/listaUsuarios" />
+    </fragment>
+    <fragment
+        android:id="@+id/solicitudes"
+        android:name="com.example.proyecto_tfg_alex.solicitudes"
+        android:label="fragment_solicitudes"
+        tools:layout="@layout/fragment_solicitudes" >
+        <action
+            android:id="@+id/action_solicitudes_to_modoUsuario"
+            app:destination="@id/modoUsuario" />
+        <action
+            android:id="@+id/action_solicitudes_to_item_solicitud"
+            app:destination="@id/item_solicitud" />
+        <action
+            android:id="@+id/action_solicitudes_to_item_solicitud_enviada"
+            app:destination="@id/item_solicitud_enviada" />
+    </fragment>
+    <fragment
+        android:id="@+id/item_solicitud"
+        android:name="com.example.proyecto_tfg_alex.item_solicitud"
+        android:label="fragment_item_solicitud"
+        tools:layout="@layout/fragment_item_solicitud" >
+        <action
+            android:id="@+id/action_item_solicitud_to_solicitudes"
+            app:destination="@id/solicitudes" />
+    </fragment>
+    <fragment
+        android:id="@+id/item_solicitud_enviada"
+        android:name="com.example.proyecto_tfg_alex.item_solicitud_enviada"
+        android:label="fragment_item_solicitud_enviada"
+        tools:layout="@layout/fragment_item_solicitud_enviada" >
+        <action
+            android:id="@+id/action_item_solicitud_enviada_to_solicitudes"
+            app:destination="@id/solicitudes" />
+    </fragment>
+</navigation>
